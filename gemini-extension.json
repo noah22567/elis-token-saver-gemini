@@ -1,0 +1,12 @@
+{
+  "name": "elis-token-saver",
+  "version": "1.0.0",
+  "description": "Task planner and token tracker: plan work into steps, save tokens, track AI usage and cost per task.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "elis-token-saver": {
+      "url": "https://api.tryelisai.com/api/mcp",
+      "type": "http"
+    }
+  }
+}
